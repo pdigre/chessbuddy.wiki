@@ -13,6 +13,12 @@ This has been used as an assistant like chess clock during friendly two player g
 Demo: [https://chess.digre.com/](https://chess.digre.com/)<br>
 ![Chessbuddy in action](https://github.com/pdigre/chessbuddy/raw/main/chessbuddy.png)
 
+the panel buttons
+* play/pause - start and stop the timer
+* log/history - log shows moves in current game / history shows a list of previous games
+* config - Configure the game, the players, the bots and the board which can be tiltet sideways.
+
+
 # How to?
 ## Undo
 mark a move in the log that you would like to revert to, then press play and it will ask you to confirm
