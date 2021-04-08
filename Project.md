@@ -1,5 +1,5 @@
 Builds:
-* v 0.2 - https://www.digre.com/chess/
+* v 0.2 - https://chess.digre.com/
 
 Resources
 * http://matt.might.net/articles/how-to-native-iphone-ipad-apps-in-javascript/
