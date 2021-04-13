@@ -1,6 +1,6 @@
-# ChessBuddy - A companion when playing chess alone or with friends
+# ChessBuddy - A companion when playing chess
 
-This has been used as an assistant like chess clock during friendly two player games. It helps learning.
+This has been used as an assistant like chess clock during friendly two player games. It is designed to help learning.
 
 * It marks board with openings it knows. (yellow dots, see description above the log)
 * It marks board with what Stockfish would have done. (green dots)
