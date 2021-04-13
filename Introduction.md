@@ -1,4 +1,4 @@
-# ChessBuddy
+# ChessBuddy - A companion when playing chess alone or with friends
 
 This has been used as an assistant like chess clock during friendly two player games. It helps learning.
 
